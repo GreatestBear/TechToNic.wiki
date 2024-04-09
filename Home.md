@@ -12,7 +12,6 @@
 
 1. **로그인/회원가입 화면**
     - "카카오로 시작하기" 버튼이 화면의 중앙에 배치되고, 이 버튼을 클릭하면 카카오 계정으로 로그인/회원가입이 진행된다.
-        
 ![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/1.jpg)
         
 - 사용자가 "카카오로 시작하기" 버튼을 클릭하면, 카카오 계정 로그인 페이지로 넘어간다. 사용자는 자신의 카카오 계정 정보(이메일/비밀번호)를 입력하여 인증을 진행할 수 있다.
@@ -21,7 +20,7 @@
 2. **카카오 계정 인증 화면**
     - 사용자가 "카카오로 시작하기" 버튼을 클릭하면, 카카오 계정 로그인 페이지로 넘어간다. 사용자는 자신의 카카오 계정 정보(이메일/비밀번호)를 입력하여 인증을 진행할 수 있다.
 
-![카카오_로그인.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/578cd5eb-92fc-46f7-9fb5-27a5d1c6f775/%EC%B9%B4%EC%B9%B4%EC%98%A4_%EB%A1%9C%EA%B7%B8%EC%9D%B8.jpg)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/2.jpg)
 
 ### **상호작용 설명**
 
@@ -45,9 +44,7 @@
     - 각 정보 항목 옆에는 드롭다운 메뉴 또는 입력란이 있어 사용자가 자신의 정보를 쉽게 입력할 수 있다.
     - 정보 입력을 완료한 후 "저장" 버튼을 클릭하여 모든 정보를 어플리케이션에 저장할 수 있다.
 
-![iPhone 13 & 14 - 5.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/1888175b-ff3c-47d4-b7da-d02e66e90237/iPhone_13__14_-_5.png)
-
-![iPhone 13 & 14 - 3.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/3cf8e597-56ae-4ce8-bba5-cd7b1bb5fa96/iPhone_13__14_-_3.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/3.jpg)
 
 ### **상호작용 설명**
 
@@ -69,10 +66,7 @@
 
 1. "가족 구성원(피보호인) 추가" 버튼과 피보호인의 코드를 이용해 가족 구성원(피보호인)을 어플리케이션에 등록할 수 있다. 
 
-![iPhone 13 & 14 - 6.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/bf891f55-c626-4223-8cb2-238faaafb2ef/iPhone_13__14_-_6.png)
-
-![iPhone 13 & 14 - 7.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/432bdce9-445e-4c65-825e-bdb27c36905e/iPhone_13__14_-_7.png)
-
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/4.jpg)
 ### **상호작용 설명**
 
 1. 사용자는 어플리케이션의 메뉴에서 "가족 구성원(피보호인) 관리"를 선택한다.
@@ -94,10 +88,7 @@
 - 사용자는 화면 하단에 위치한 대화 입력란에 질문이나 건강 상태에 대한 설명을 입력할 수 있다.
 - "편안이"가 제공하는 답변은 대화창에 실시간으로 표시된다.
 
-![iPhone 13 & 14 - 4.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/96576ec3-22f9-4e37-ac34-6e6ff5f0d361/iPhone_13__14_-_4.png)
-
-![iPhone 13 & 14 - 9.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/3c4f985c-945f-4310-b396-8772c0ee4375/iPhone_13__14_-_9.png)
-
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/5.jpg)
 ### **상호작용 설명**
 
 1. 사용자는 어플리케이션의 메인 화면에서 "편안이와 상담하기" 버튼을 클릭하여 챗봇과의 상담을 시작한다.
@@ -120,8 +111,9 @@
 2. **약 복용 알림**
     - 설정된 시간에 따라 사용자의 스마트폰으로 약 복용 알림이 전송된다. 알림에는 약의 이름과 복용량이 포함된다.
 
-![iPhone 13 & 14 - 1.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/70e999f8-b6cf-45ea-a3aa-89860f6f86b0/iPhone_13__14_-_1.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/6.jpg)
 
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/7.jpg)
 ### 상호작용 설명
 
 1. 사용자는 어플리케이션의 메뉴에서 "약 복용 시간 설정"을 선택한다.
@@ -150,13 +142,9 @@
     - 약의 이름, 복용량, 복용 시간 등을 입력할 수 있는 입력란이 제공된다. 사용자는 자신이 복용하는 약의 상세 정보를 수동으로 입력할 수 있다.
     
 
-![1.PNG](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/57508ec9-f276-46b4-a9d0-d09dab6dd335/1.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/8.jpg)
 
-![2.PNG](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/d0418477-33eb-4e8a-9f1e-9720e7335580/2.png)
-
-![1.PNG](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/aaf8f2b5-0671-452a-910c-84766df25940/1.png)
-
-![3.PNG](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/37cb0e96-5035-4355-929e-a23ec7eaaaea/3.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/9.jpg)
 
 ### 상호작용 설명
 
@@ -193,7 +181,7 @@ Front-end 이종훈 팀원
 
 ### **데이터베이스 스키마**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/40c383e6-7deb-4cb5-8b98-802c3808ccc0/Untitled.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/10.jpg)
 
 ### 알고리즘 혹은 아키텍쳐 설명
 
@@ -224,7 +212,7 @@ Front-end 이종혁 팀원, Back-end 장태종 팀원
 
 ### **데이터베이스 스키마**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/40c383e6-7deb-4cb5-8b98-802c3808ccc0/Untitled.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/10.jpg)
 
 ### 알고리즘 혹은 아키텍쳐 설명
 
@@ -253,9 +241,7 @@ Front-end 이종훈 팀원, Back-end 임강민 팀원
 
 ### **데이터베이스 스키마**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/a2247a78-6977-4022-b98c-f79b9df7572e/Untitled.png)
-
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/f89eb3b5-c4f1-4943-9459-bc0ca4b43316/Untitled.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/12.jpg)
 
 ### 알고리즘 혹은 아키텍쳐 설명
 
@@ -311,7 +297,7 @@ Front-end 이종훈 팀원, Back-end 임강민 팀원
 
 ### **데이터베이스 스키마**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/f46b90a5-d23c-443c-9cca-c105bce16478/Untitled.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/13.jpg)
 
 ### 알고리즘 혹은 아키텍쳐 설명
 
@@ -339,7 +325,7 @@ Front-end 이종혁 팀원, Back-end 장태종 팀원
 
 ### **데이터베이스 스키마**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/798dec26-834a-47d3-adc9-f80ca97ced12/Untitled.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/13.jpg)
 
 ### 알고리즘 혹은 아키텍쳐 설명
 
@@ -352,81 +338,81 @@ Front-end 이종혁 팀원, Back-end 장태종 팀원
 
 **엔진옵션 선택**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/34d2c289-4633-4e15-9126-ff75c814220e/Untitled.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/14.jpg)
 
 - MariaDB는 MySQL과 비교하여 성능 개선을 위해 여러 가지 최적화를 적용한다. 특히, 스레드 처리, 쿼리 최적화, 색인 사용, 디스크 및 메모리 관리 등의 측면에서 더 효율적으로 동작할 수 있기 때문에 프로젝트에 유리하다고 판단하여 선택하게 되었다.
 
 **템플릿 선택**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/054fc9a5-3254-474a-bf2f-3df93c79a5a0/Untitled.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/15.jpg)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/2e7816de-f797-48c6-bcb2-896b6eb42a9a/Untitled.png)
+
 
 - 프리티어는 저용량이지만 12개월 무료이기 때문에 규모가 작은 늘편안 프로젝트에 적합하다.
 
 **스토리지 선택**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/8abab437-e419-4e0b-a98c-903a0cc24747/Untitled.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/16.jpg)
 
 - 범용(SSSD) 데이터베이스 스토리지는 프리티어에서 20GB까지 무료로 제공하므로 스토리지 값을 20으로 변경해준다.
 - 스토리지 자동조정 활성화시 과금이 발생할 수 있으므로 스토리지 자동 조정 활성화는 반드시 체크해제 해준다.
 
 **파라미터 수정**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/f4302ffa-6482-49de-bedc-6dced41a71e9/Untitled.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/17.jpg)
 
 - 파라미터 time_zone을 Asia/Seoul로 선택하여 데이터베이스 서버의 시간대를 대한민국 시간으로 설정하여 데이터베이스 서버가 사용자와 동일한 시간대에 있어서 일관성 있는 시간 정보를 유지할 수 있도록 한다.
 
 **보안그룹 설정**
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/79c47bf6-6be5-48f7-9759-81480fda9650/Untitled.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/32.jpg)
 
 MYSQL/Aurora를 선택한 후 사용자는 EC2의 보안그룹을 선택한다.
 
 # Amazon EC2
 
-![1.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/794594d8-b3a7-4beb-adff-40856ff6c65b/1.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/19.jpg)
 
 Amazon에 로그인을 하고 서비스 검색에서 EC2를 검색한다.
 
-![2.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/d6f50a85-59af-457c-a90b-5f3c34cbdbb4/2.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/20.jpg)
 
 검색한 EC2 서비스에서 인스턴스 시작 부분이 있는데
 
-![3.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/1d9c54eb-92ab-4ada-a9b4-430382b1bb1e/3.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/21.jpg)
 
 들어가면 인스턴스를 시작할 때 인스턴스 정보를 설정할 수 있다.
 
-![4.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/f5a17c4c-5baf-4fec-9c06-7d453b6d1853/4.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/22.jpg)
 
 우선 제공하는 기능으로 빠른 설정을 위해 리눅스환경 그리고 macOS환경 윈도우 환경등 여러 환경에 대한 이미지 서비스를 제공하고 있다.
 
-![5.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/6e2744f5-9b9f-455a-be32-006a491ce59d/5.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/23.jpg)
 
 또한 생성할 인스턴스에 대해서 간단한 성능별 가격정책을 확인하고 정할 수 있다.
 
-![7.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/0f95da18-ca56-4e88-8958-da9e3176f0e3/7.png)
-
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/24.jpg)
 그리고 사용할 스토리지 용량을 설정할 수 있으며
 
-![7.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/7c5941c8-e152-4b8f-b61d-f91f54d9402e/7.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/25.jpg)
 
-![8.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/a542ab84-778c-4dee-a3ee-bb73736bd374/8.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/26.jpg)
 
 오른쪽의 요약 부분에서 설정한 인스턴스 정보를 확인하고 인스턴스 시작을 요청할 수 있다. 주의사항으로는 생성한 프리티어 인스턴스 유형에 포함되는 부분을 알려주고 있다.
 
-![9.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/d76f2123-1442-41b3-b055-76e0e257d075/9.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/27.jpg)
 
 생성완한 인스턴스를 확인할 수 있으며
 
-![10.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/9d7a2e02-027a-4414-9114-6b8ea40d1957/10.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/28.jpg)
 
 대시보드에서 보유한 인스턴스에 대한 상태정보를 받아볼 수 있다.
 
-![11.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/eceae5b9-2bd0-46e4-a0f2-99b4961ad76a/11.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/29.jpg)
 
 인스턴스 상태 관리에 들어가 인스턴스의 상태를 변경할 수 있으며
 
-![12.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b64dcc8d-2f09-43da-b7b1-47401eafba57/9d054415-32e9-4d92-a36f-388fed50206c/12.png)
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/30.jpg)
 
 만약 필요하지 않은 상황에서 결제가 되는 상황이라면 인스턴스를 종료하여 비용을 절약하는 방법이 필요할 수도 있다.
+![](https://github.com/GreatestBear/TechToNic/blob/main/wiki_images/31.jpg)
